@@ -16,7 +16,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:3000/health. You should see `{"status":"ok"}`. The server restarts by itself when you save a file.
+Then open http://localhost:8000/health. You should see `{"status":"ok"}`. The server restarts by itself when you save a file.
 
 ## Run the tests
 

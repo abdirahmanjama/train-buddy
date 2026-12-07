@@ -1,0 +1,4892 @@
+[
+  {
+    "id": "4ee4334e-ce92-4136-ac3a-812f765e6cb5",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T20:00:00Z",
+    "arriveAt": "2027-01-13T21:03:00Z",
+    "price": {
+      "amount": 1959,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": true,
+    "disruptionMessage": "Signalling problem near the station"
+  },
+  {
+    "id": "ea83bf00-7135-4221-a6c9-537f84dad06a",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-13T06:50:00Z",
+    "arriveAt": "2027-01-13T09:29:00Z",
+    "price": {
+      "amount": 10269,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a5a1c825-2a95-48c3-9ae1-dbadaa2960fd",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-12T19:40:00Z",
+    "arriveAt": "2027-01-12T20:27:00Z",
+    "price": {
+      "amount": 1059,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "600b4b35-6a0a-47d5-a0b8-575544caa5a2",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-13T13:10:00Z",
+    "arriveAt": "2027-01-13T14:24:00Z",
+    "price": {
+      "amount": 1599,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "74797b61-2737-4b52-ba6a-210722319050",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T09:50:00Z",
+    "arriveAt": "2027-01-12T11:29:00Z",
+    "price": {
+      "amount": 2269,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "1346d1a9-f680-4cdb-b7e4-90c71d7bc313",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T14:10:00Z",
+    "arriveAt": "2027-01-12T16:09:00Z",
+    "price": {
+      "amount": 9339,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "8dd4595b-5c63-46f3-86ba-8cd37e7838c9",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-12T11:25:00Z",
+    "arriveAt": "2027-01-12T13:26:00Z",
+    "price": {
+      "amount": 9399,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c6b6e4ad-e7ea-4d5a-b1a3-ac4d828c37e7",
+    "originId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T16:15:00Z",
+    "arriveAt": "2027-01-11T17:02:00Z",
+    "price": {
+      "amount": 2609,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "75424646-4d37-4539-857d-d3b3a8addf36",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-13T09:35:00Z",
+    "arriveAt": "2027-01-13T13:56:00Z",
+    "price": {
+      "amount": 14449,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "fcd6bdca-5876-4d09-b1fa-f665711533f3",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-13T20:20:00Z",
+    "arriveAt": "2027-01-13T22:43:00Z",
+    "price": {
+      "amount": 8829,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "57eb89b1-d65e-49dd-a62d-2d06cf9b8558",
+    "originId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T12:25:00Z",
+    "arriveAt": "2027-01-13T13:40:00Z",
+    "price": {
+      "amount": 3729,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "efc9909e-d9af-4e09-b91e-3d6ebd1a8f4b",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-12T15:25:00Z",
+    "arriveAt": "2027-01-12T16:17:00Z",
+    "price": {
+      "amount": 2349,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b0c07fcc-96ad-44df-adf7-5924c5b8386b",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-13T14:15:00Z",
+    "arriveAt": "2027-01-13T15:07:00Z",
+    "price": {
+      "amount": 1629,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "78ef7666-b7a4-4719-948e-1f6b69ce1e4e",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-12T13:15:00Z",
+    "arriveAt": "2027-01-12T14:12:00Z",
+    "price": {
+      "amount": 2319,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": true,
+    "disruptionMessage": "Signalling problem near the station"
+  },
+  {
+    "id": "68949b8d-00af-4b3a-a812-859a1337739e",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-12T09:15:00Z",
+    "arriveAt": "2027-01-12T11:45:00Z",
+    "price": {
+      "amount": 5429,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "778eedb3-693d-4fbc-ac6f-a6115ab33edf",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T21:15:00Z",
+    "arriveAt": "2027-01-12T23:49:00Z",
+    "price": {
+      "amount": 5779,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6553867d-a881-4fd3-947d-577bfa5a91ca",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T13:30:00Z",
+    "arriveAt": "2027-01-11T15:29:00Z",
+    "price": {
+      "amount": 11149,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6e068097-25e9-4977-8d72-48e2951f58d0",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T19:40:00Z",
+    "arriveAt": "2027-01-11T21:01:00Z",
+    "price": {
+      "amount": 5049,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "fc043f08-9207-4158-b277-1f63ada58417",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-13T20:15:00Z",
+    "arriveAt": "2027-01-13T22:05:00Z",
+    "price": {
+      "amount": 9289,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "e3954cb1-7f7f-4c0a-87c0-d116a394ed54",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T07:50:00Z",
+    "arriveAt": "2027-01-11T09:39:00Z",
+    "price": {
+      "amount": 4339,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c8b8d9c6-ed30-49cf-83e4-58fc63f2ae24",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T21:35:00Z",
+    "arriveAt": "2027-01-13T23:41:00Z",
+    "price": {
+      "amount": 6429,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": true,
+    "disruptionMessage": "Severe weather"
+  },
+  {
+    "id": "39669fa7-5997-4043-b3b1-025bfff9f585",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T14:30:00Z",
+    "arriveAt": "2027-01-13T16:55:00Z",
+    "price": {
+      "amount": 4679,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "bd9bc648-a876-4e85-bddf-a03aaa8430f8",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-13T13:05:00Z",
+    "arriveAt": "2027-01-13T14:25:00Z",
+    "price": {
+      "amount": 1669,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Coastline Trains",
+    "isCancelled": true,
+    "disruptionMessage": "Shortage of train crew"
+  },
+  {
+    "id": "ec955f87-ae5e-4365-b2eb-74749458054e",
+    "originId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T08:10:00Z",
+    "arriveAt": "2027-01-12T10:10:00Z",
+    "price": {
+      "amount": 2489,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "3e19fc1d-9f6a-4a65-bd54-da044dcd0009",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T16:05:00Z",
+    "arriveAt": "2027-01-13T16:56:00Z",
+    "price": {
+      "amount": 1059,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "3ae88926-b423-4cde-8857-511761554667",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "departAt": "2027-01-13T14:20:00Z",
+    "arriveAt": "2027-01-13T15:20:00Z",
+    "price": {
+      "amount": 3199,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "3b982ef8-daf6-4a26-946d-3f31fc377a4c",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T17:45:00Z",
+    "arriveAt": "2027-01-11T19:51:00Z",
+    "price": {
+      "amount": 11069,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "3602f8ac-10f1-4c81-848a-aa9e66b2bc5b",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T13:50:00Z",
+    "arriveAt": "2027-01-12T16:02:00Z",
+    "price": {
+      "amount": 12569,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "4eed4124-73b0-4676-b527-a5c8c534ca08",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-13T09:10:00Z",
+    "arriveAt": "2027-01-13T10:43:00Z",
+    "price": {
+      "amount": 2569,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6de59332-9364-43d0-9024-bdc6dcb33df3",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "departAt": "2027-01-13T17:05:00Z",
+    "arriveAt": "2027-01-13T18:03:00Z",
+    "price": {
+      "amount": 1369,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "f1738856-e25d-46eb-9e9a-9f83066803ee",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T14:45:00Z",
+    "arriveAt": "2027-01-13T16:46:00Z",
+    "price": {
+      "amount": 4649,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "59dcabd0-56fe-4fb9-abe9-e2074f199ec0",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T06:45:00Z",
+    "arriveAt": "2027-01-13T11:41:00Z",
+    "price": {
+      "amount": 8129,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "27b608dc-589d-4cb0-b5eb-89c23f5cf2f3",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-12T06:00:00Z",
+    "arriveAt": "2027-01-12T07:21:00Z",
+    "price": {
+      "amount": 1219,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "bb44badc-ea98-4ef8-90d7-5e373bf2025f",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-13T18:35:00Z",
+    "arriveAt": "2027-01-13T18:56:00Z",
+    "price": {
+      "amount": 769,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "723ef466-b43b-427f-82a2-59a6c6641285",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-13T09:00:00Z",
+    "arriveAt": "2027-01-13T11:32:00Z",
+    "price": {
+      "amount": 10259,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "424211e2-960b-40f4-9513-2c2215839b99",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-11T07:15:00Z",
+    "arriveAt": "2027-01-11T08:46:00Z",
+    "price": {
+      "amount": 4829,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "d226a8b3-b674-410d-9218-c9d6c093bfb0",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-11T07:10:00Z",
+    "arriveAt": "2027-01-11T10:15:00Z",
+    "price": {
+      "amount": 8729,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "01bf9e73-3f80-4385-af92-40b652d78f10",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T19:40:00Z",
+    "arriveAt": "2027-01-11T20:33:00Z",
+    "price": {
+      "amount": 1409,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "5c0b9b10-a757-4b10-82f5-25b902ed73ce",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T14:30:00Z",
+    "arriveAt": "2027-01-11T15:30:00Z",
+    "price": {
+      "amount": 1649,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "0e2f8958-de43-4e06-a924-706980bbae52",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-13T17:10:00Z",
+    "arriveAt": "2027-01-13T19:37:00Z",
+    "price": {
+      "amount": 9219,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "28a39779-9c1c-4517-85d2-d0a686295b5d",
+    "originId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T08:40:00Z",
+    "arriveAt": "2027-01-13T09:43:00Z",
+    "price": {
+      "amount": 3099,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "218a1536-8c99-4894-845d-cc38341c6494",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T19:00:00Z",
+    "arriveAt": "2027-01-12T21:25:00Z",
+    "price": {
+      "amount": 9169,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "8e485223-46b9-4991-a14e-b70db380c73a",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T16:10:00Z",
+    "arriveAt": "2027-01-11T20:43:00Z",
+    "price": {
+      "amount": 11339,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "4eb9047d-ba2a-43d9-bcf2-fc3bd95874c2",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-11T13:40:00Z",
+    "arriveAt": "2027-01-11T15:10:00Z",
+    "price": {
+      "amount": 2099,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "861b4f5b-45a0-4539-ade8-370ace9e9ebd",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T14:10:00Z",
+    "arriveAt": "2027-01-11T14:53:00Z",
+    "price": {
+      "amount": 1899,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": true,
+    "disruptionMessage": "Signalling problem near the station"
+  },
+  {
+    "id": "e63658c9-12d0-498d-b18d-4d05e8e22743",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T06:00:00Z",
+    "arriveAt": "2027-01-11T11:17:00Z",
+    "price": {
+      "amount": 13969,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c35b9fea-1578-4709-88f9-e3d01feae1e0",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-13T14:00:00Z",
+    "arriveAt": "2027-01-13T15:59:00Z",
+    "price": {
+      "amount": 8039,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "69df14e9-3896-41dd-8570-b59fa903ae67",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-13T16:45:00Z",
+    "arriveAt": "2027-01-13T17:12:00Z",
+    "price": {
+      "amount": 949,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b70b3420-f104-4785-a58b-252360141de9",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-11T11:20:00Z",
+    "arriveAt": "2027-01-11T15:54:00Z",
+    "price": {
+      "amount": 14429,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "9e3d750d-f296-49f0-8d23-72c22bffe17b",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "departAt": "2027-01-13T18:55:00Z",
+    "arriveAt": "2027-01-13T20:02:00Z",
+    "price": {
+      "amount": 2339,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "fa02eaec-96ef-4ad6-b97e-670346c8adfe",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T12:25:00Z",
+    "arriveAt": "2027-01-12T16:55:00Z",
+    "price": {
+      "amount": 9389,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "43ff5011-3d1a-45dd-906e-5a9ab758588d",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-12T19:50:00Z",
+    "arriveAt": "2027-01-12T21:17:00Z",
+    "price": {
+      "amount": 6889,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "530a37df-0bc6-4066-8769-165fe746ccb9",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-12T08:30:00Z",
+    "arriveAt": "2027-01-12T11:23:00Z",
+    "price": {
+      "amount": 7109,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a8f7ef5a-060e-4f5b-b911-84973a43b2ba",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T21:15:00Z",
+    "arriveAt": "2027-01-12T22:43:00Z",
+    "price": {
+      "amount": 3919,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "25d4a0fc-6154-4765-9756-ba9cc64c9647",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-12T13:55:00Z",
+    "arriveAt": "2027-01-12T15:25:00Z",
+    "price": {
+      "amount": 3519,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "950df1a0-7aaf-4001-9912-316afd9e8e20",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-12T15:15:00Z",
+    "arriveAt": "2027-01-12T16:13:00Z",
+    "price": {
+      "amount": 2209,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": true,
+    "disruptionMessage": "Severe weather"
+  },
+  {
+    "id": "abd2b512-1335-45db-8eaf-04b5f2a9dc8a",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-12T17:35:00Z",
+    "arriveAt": "2027-01-12T19:43:00Z",
+    "price": {
+      "amount": 5699,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "88d00abd-cbb1-4c79-9036-708dd9a09007",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-11T21:25:00Z",
+    "arriveAt": "2027-01-11T22:24:00Z",
+    "price": {
+      "amount": 1819,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a4afe7bd-ae45-4cc6-b88e-830fde1e994a",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-13T18:25:00Z",
+    "arriveAt": "2027-01-13T20:48:00Z",
+    "price": {
+      "amount": 3599,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a56b61e0-4ba8-44ca-a449-cb6fbf72ae52",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-12T15:55:00Z",
+    "arriveAt": "2027-01-12T16:41:00Z",
+    "price": {
+      "amount": 1529,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "51beb80e-b7e6-414c-9c8a-49225005680f",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T07:10:00Z",
+    "arriveAt": "2027-01-11T08:49:00Z",
+    "price": {
+      "amount": 2449,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "991965ea-98d0-4c2c-97d3-0f328de1596c",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-12T08:10:00Z",
+    "arriveAt": "2027-01-12T10:48:00Z",
+    "price": {
+      "amount": 3689,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": true,
+    "disruptionMessage": "Fault with this train"
+  },
+  {
+    "id": "550c2fe9-654c-41d9-b2e6-182801bb819c",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-13T14:15:00Z",
+    "arriveAt": "2027-01-13T17:11:00Z",
+    "price": {
+      "amount": 5769,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "27c8fc6c-1be5-44c3-95af-6d0cc5285425",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-13T16:25:00Z",
+    "arriveAt": "2027-01-13T17:47:00Z",
+    "price": {
+      "amount": 5849,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "71818dcf-379e-4c6e-9edb-0d3cb0b63bcf",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-11T10:30:00Z",
+    "arriveAt": "2027-01-11T15:28:00Z",
+    "price": {
+      "amount": 16899,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "59e7703a-70aa-4b0d-aa03-8ad4a667b982",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-11T10:50:00Z",
+    "arriveAt": "2027-01-11T12:00:00Z",
+    "price": {
+      "amount": 1549,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Coastline Trains",
+    "isCancelled": true,
+    "disruptionMessage": "Shortage of train crew"
+  },
+  {
+    "id": "b86677aa-23d4-426b-ab54-ff7a5a2837b2",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-11T16:20:00Z",
+    "arriveAt": "2027-01-11T19:25:00Z",
+    "price": {
+      "amount": 5789,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "f96c9a0a-3404-402a-abc1-bb5282e4dd4a",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-13T19:30:00Z",
+    "arriveAt": "2027-01-13T20:26:00Z",
+    "price": {
+      "amount": 1179,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "afbb411a-a123-4a8c-93b7-a88612f70c97",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T11:00:00Z",
+    "arriveAt": "2027-01-13T15:28:00Z",
+    "price": {
+      "amount": 17669,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ce3714af-99b4-4350-af2b-99b4d9acd158",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-12T08:45:00Z",
+    "arriveAt": "2027-01-12T13:47:00Z",
+    "price": {
+      "amount": 8209,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a3209116-222d-46a4-8163-b6ce1877bc06",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-12T13:40:00Z",
+    "arriveAt": "2027-01-12T15:14:00Z",
+    "price": {
+      "amount": 5979,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": true,
+    "disruptionMessage": "Severe weather"
+  },
+  {
+    "id": "ab102c9b-d168-4e09-b1f7-d90413075157",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-11T21:10:00Z",
+    "arriveAt": "2027-01-12T00:30:00Z",
+    "price": {
+      "amount": 6159,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c566aa81-b15e-44f6-94d3-07952e4bebc4",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-12T07:50:00Z",
+    "arriveAt": "2027-01-12T09:29:00Z",
+    "price": {
+      "amount": 7299,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ee4a9b5d-5195-44e3-8737-4c86397b5f51",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-11T19:00:00Z",
+    "arriveAt": "2027-01-11T20:42:00Z",
+    "price": {
+      "amount": 5919,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": true,
+    "disruptionMessage": "Signalling problem near the station"
+  },
+  {
+    "id": "44d7df9a-238b-45b7-ab64-777c6177a771",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-13T06:20:00Z",
+    "arriveAt": "2027-01-13T08:52:00Z",
+    "price": {
+      "amount": 6439,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "5f8a14bd-74bd-4c93-8177-b66137fe032c",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-11T07:00:00Z",
+    "arriveAt": "2027-01-11T09:32:00Z",
+    "price": {
+      "amount": 3479,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "54cc1e2a-5e4c-4287-8442-51dbd0d4ea67",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-11T15:45:00Z",
+    "arriveAt": "2027-01-11T17:25:00Z",
+    "price": {
+      "amount": 4139,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "dc8aee30-be60-43f7-a8be-9288e5af6e39",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-13T16:35:00Z",
+    "arriveAt": "2027-01-13T19:24:00Z",
+    "price": {
+      "amount": 11659,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "5f90bed6-fb25-464d-a30a-a767a2bb522b",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-13T08:40:00Z",
+    "arriveAt": "2027-01-13T10:39:00Z",
+    "price": {
+      "amount": 5949,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "620e99d3-3b33-43d8-a69c-d696236c7b87",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T08:55:00Z",
+    "arriveAt": "2027-01-11T11:15:00Z",
+    "price": {
+      "amount": 7259,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "50032b35-1857-4baf-bac7-e2b96a7e4c36",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T12:30:00Z",
+    "arriveAt": "2027-01-11T17:03:00Z",
+    "price": {
+      "amount": 9959,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "4b8c5bdc-e8dd-4e5a-9712-fb1621a4344f",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T09:50:00Z",
+    "arriveAt": "2027-01-12T12:13:00Z",
+    "price": {
+      "amount": 4099,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "5373bf4d-5da4-4cb9-afdc-999289718eea",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-12T06:55:00Z",
+    "arriveAt": "2027-01-12T07:42:00Z",
+    "price": {
+      "amount": 1849,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "aba4fc03-5efa-4c5b-b421-ff46637e4b01",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T07:20:00Z",
+    "arriveAt": "2027-01-13T09:39:00Z",
+    "price": {
+      "amount": 5579,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ac2a4f71-a77d-45f1-97c4-fe9ce1e0fffc",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T20:15:00Z",
+    "arriveAt": "2027-01-12T21:41:00Z",
+    "price": {
+      "amount": 1929,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "71a3fad2-b094-4d2a-aaa9-3b436d15f16f",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-12T15:25:00Z",
+    "arriveAt": "2027-01-12T17:29:00Z",
+    "price": {
+      "amount": 5929,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "9f871ce7-5487-4d4f-abb7-a385aa0b7b14",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T06:40:00Z",
+    "arriveAt": "2027-01-13T08:57:00Z",
+    "price": {
+      "amount": 4199,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Midlands Express",
+    "isCancelled": true,
+    "disruptionMessage": "Fault with this train"
+  },
+  {
+    "id": "21f8072d-ddb7-470e-b390-b059207bbe21",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-13T09:10:00Z",
+    "arriveAt": "2027-01-13T10:42:00Z",
+    "price": {
+      "amount": 2389,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "5dae1201-673b-48bd-838c-1dec5da39a73",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T15:40:00Z",
+    "arriveAt": "2027-01-13T17:18:00Z",
+    "price": {
+      "amount": 2209,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a137f8e4-67b1-4040-8c39-b9253b5ae288",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-11T13:40:00Z",
+    "arriveAt": "2027-01-11T14:35:00Z",
+    "price": {
+      "amount": 1819,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "2a131c1f-ccd0-45c1-ad59-00dd1bff3142",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-11T20:25:00Z",
+    "arriveAt": "2027-01-11T21:13:00Z",
+    "price": {
+      "amount": 919,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "d5ca69ab-8a2e-4a93-8558-0bb281f7f3fb",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-12T12:15:00Z",
+    "arriveAt": "2027-01-12T14:20:00Z",
+    "price": {
+      "amount": 5339,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "0cd620c2-0ea2-422b-9048-67babf7b539b",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-11T21:10:00Z",
+    "arriveAt": "2027-01-11T22:28:00Z",
+    "price": {
+      "amount": 5209,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "bfbeac7a-efc5-4738-afb2-1e667ed17aab",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-12T07:10:00Z",
+    "arriveAt": "2027-01-12T08:01:00Z",
+    "price": {
+      "amount": 3029,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b02b61c4-a3d7-4628-ace6-6fa2fd5166e6",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T08:45:00Z",
+    "arriveAt": "2027-01-11T11:24:00Z",
+    "price": {
+      "amount": 6419,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ef40d162-0f6c-49bf-be7e-e3628a89b0f0",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-11T06:55:00Z",
+    "arriveAt": "2027-01-11T07:16:00Z",
+    "price": {
+      "amount": 1089,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c3a00c6f-2321-41e1-8471-04c036136e15",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "departAt": "2027-01-13T15:00:00Z",
+    "arriveAt": "2027-01-13T15:46:00Z",
+    "price": {
+      "amount": 1339,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a6846099-f729-4951-8591-31d2bbda0242",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-13T09:30:00Z",
+    "arriveAt": "2027-01-13T15:09:00Z",
+    "price": {
+      "amount": 16159,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "44007d5a-e88d-4719-a624-2b40a5cb63a2",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-12T13:20:00Z",
+    "arriveAt": "2027-01-12T16:06:00Z",
+    "price": {
+      "amount": 7569,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ab8ddeb4-5230-4fbd-9553-b2fe6889803e",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-13T14:10:00Z",
+    "arriveAt": "2027-01-13T17:21:00Z",
+    "price": {
+      "amount": 11909,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "bd9419aa-3ea6-45b2-8c76-0d28df495037",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-12T06:15:00Z",
+    "arriveAt": "2027-01-12T06:36:00Z",
+    "price": {
+      "amount": 1119,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6f3f920c-98b8-44cc-9bc0-44fc09cb3942",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T16:00:00Z",
+    "arriveAt": "2027-01-12T17:22:00Z",
+    "price": {
+      "amount": 5219,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "d105c8d6-47c1-4017-a045-2909536d47d7",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-11T11:30:00Z",
+    "arriveAt": "2027-01-11T13:08:00Z",
+    "price": {
+      "amount": 2509,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "610e6a64-e130-4617-82df-f33556666f9f",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T10:35:00Z",
+    "arriveAt": "2027-01-13T12:57:00Z",
+    "price": {
+      "amount": 7329,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "f6d22a7b-aec7-4a82-948b-4376602a4e57",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-11T19:25:00Z",
+    "arriveAt": "2027-01-11T20:43:00Z",
+    "price": {
+      "amount": 1609,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "775c30b5-6173-4c48-8876-9153c68813fe",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-13T21:15:00Z",
+    "arriveAt": "2027-01-13T22:03:00Z",
+    "price": {
+      "amount": 1659,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "402adf9c-8a4b-4f7c-a147-2a15fcce96f6",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-12T13:25:00Z",
+    "arriveAt": "2027-01-12T18:14:00Z",
+    "price": {
+      "amount": 9249,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "7321bf6b-0a80-46ec-a558-2e16bd29ede9",
+    "originId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T08:45:00Z",
+    "arriveAt": "2027-01-12T09:44:00Z",
+    "price": {
+      "amount": 2779,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "da09dfa0-5282-4d80-84b5-91f797ac6aa8",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-13T14:45:00Z",
+    "arriveAt": "2027-01-13T19:52:00Z",
+    "price": {
+      "amount": 12979,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "d453f867-b97e-4224-891f-691217abb863",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-12T18:15:00Z",
+    "arriveAt": "2027-01-12T18:37:00Z",
+    "price": {
+      "amount": 1669,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "abe42e7d-b96c-4163-966b-e275c2fe8954",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-12T12:00:00Z",
+    "arriveAt": "2027-01-12T12:21:00Z",
+    "price": {
+      "amount": 1609,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "0f6b40d0-9efb-458b-9191-b3634e2d6645",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-11T13:40:00Z",
+    "arriveAt": "2027-01-11T15:59:00Z",
+    "price": {
+      "amount": 11039,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6b8e869f-d538-4b0e-b4f3-193c0ff0a55c",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T10:55:00Z",
+    "arriveAt": "2027-01-11T13:18:00Z",
+    "price": {
+      "amount": 7359,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "27209bdf-1c11-4735-9c71-3d960c0fd195",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T19:45:00Z",
+    "arriveAt": "2027-01-12T21:54:00Z",
+    "price": {
+      "amount": 9659,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": true,
+    "disruptionMessage": "Shortage of train crew"
+  },
+  {
+    "id": "2f8c83e5-6e8d-4644-a01b-fbcbf0eebcce",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-12T18:25:00Z",
+    "arriveAt": "2027-01-12T21:04:00Z",
+    "price": {
+      "amount": 5959,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "06e3f949-8cd3-4c62-8482-9b71ae84b81c",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-11T18:25:00Z",
+    "arriveAt": "2027-01-11T19:16:00Z",
+    "price": {
+      "amount": 1869,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6fa17735-b572-43d0-8b5c-ea6a41357e8c",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T16:30:00Z",
+    "arriveAt": "2027-01-13T18:16:00Z",
+    "price": {
+      "amount": 4299,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "9dd2f9de-fd98-4e33-a498-abe92999bbef",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-11T20:10:00Z",
+    "arriveAt": "2027-01-11T22:05:00Z",
+    "price": {
+      "amount": 2859,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "86e52753-7c93-46cc-97d7-a560adb14670",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "departAt": "2027-01-12T14:15:00Z",
+    "arriveAt": "2027-01-12T15:24:00Z",
+    "price": {
+      "amount": 2399,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "2dea9493-0658-463a-a98c-206fe1a47e10",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T19:45:00Z",
+    "arriveAt": "2027-01-11T21:24:00Z",
+    "price": {
+      "amount": 7089,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "4639447b-2067-4dac-88bd-13d1b540b30e",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T15:05:00Z",
+    "arriveAt": "2027-01-12T19:56:00Z",
+    "price": {
+      "amount": 11609,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "5be9fdb3-dd92-4d7c-8db9-77a99e91a71c",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-13T11:40:00Z",
+    "arriveAt": "2027-01-13T12:29:00Z",
+    "price": {
+      "amount": 1189,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6182f347-533f-4a72-b64f-a54a8c611654",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T08:25:00Z",
+    "arriveAt": "2027-01-11T13:01:00Z",
+    "price": {
+      "amount": 9229,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "4f89e3b2-d847-4c53-8605-e58a48454343",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T11:15:00Z",
+    "arriveAt": "2027-01-13T12:18:00Z",
+    "price": {
+      "amount": 869,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "70c2903f-7a8d-43aa-b82a-65e048ca7651",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T07:40:00Z",
+    "arriveAt": "2027-01-13T12:20:00Z",
+    "price": {
+      "amount": 8219,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": true,
+    "disruptionMessage": "Fault with this train"
+  },
+  {
+    "id": "bc3536df-94f7-4dba-8581-1d2d1a89b71e",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-13T14:55:00Z",
+    "arriveAt": "2027-01-13T16:41:00Z",
+    "price": {
+      "amount": 4979,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6a07f213-7129-4ec7-9b69-554d7c54535f",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "departAt": "2027-01-12T10:10:00Z",
+    "arriveAt": "2027-01-12T11:08:00Z",
+    "price": {
+      "amount": 2009,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "709b7d97-464c-44af-bd3f-3799a07295e9",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T20:20:00Z",
+    "arriveAt": "2027-01-11T23:08:00Z",
+    "price": {
+      "amount": 11099,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b963f37f-6781-4c1f-8c53-0e36addc3e13",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T13:35:00Z",
+    "arriveAt": "2027-01-12T16:00:00Z",
+    "price": {
+      "amount": 4759,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "84f2fd0f-7947-4bfa-8dd0-b4d4554227de",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-11T10:15:00Z",
+    "arriveAt": "2027-01-11T12:03:00Z",
+    "price": {
+      "amount": 1909,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c5c5ae8a-be15-4d12-90ce-77e9751303b9",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-11T06:15:00Z",
+    "arriveAt": "2027-01-11T07:07:00Z",
+    "price": {
+      "amount": 1669,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ac5f12ef-8085-4147-9e91-0f365f705b25",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T19:15:00Z",
+    "arriveAt": "2027-01-13T20:05:00Z",
+    "price": {
+      "amount": 1169,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": true,
+    "disruptionMessage": "Signalling problem near the station"
+  },
+  {
+    "id": "f186e47a-a794-4320-8cf6-e8b87fd238c3",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-11T19:20:00Z",
+    "arriveAt": "2027-01-11T21:52:00Z",
+    "price": {
+      "amount": 5309,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "d6f89f7a-c2fa-4da8-b830-8631b8f0188e",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-13T17:20:00Z",
+    "arriveAt": "2027-01-13T17:55:00Z",
+    "price": {
+      "amount": 1139,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "23a13e20-7fd2-45ee-ac48-436668bd80d7",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-12T20:55:00Z",
+    "arriveAt": "2027-01-12T21:42:00Z",
+    "price": {
+      "amount": 2259,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "46a02a9b-65ec-4acd-8f80-35f55bd20c98",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-11T20:15:00Z",
+    "arriveAt": "2027-01-12T00:59:00Z",
+    "price": {
+      "amount": 12339,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ae270da7-02f0-4b90-b143-262fdc5c0eed",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T19:45:00Z",
+    "arriveAt": "2027-01-12T22:04:00Z",
+    "price": {
+      "amount": 9839,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "bae1e137-96ee-40e5-9f87-3b46c0a0473a",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-11T10:30:00Z",
+    "arriveAt": "2027-01-11T11:40:00Z",
+    "price": {
+      "amount": 899,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "e63949d4-47c6-4688-acf3-2053af36b8cc",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-11T07:15:00Z",
+    "arriveAt": "2027-01-11T09:55:00Z",
+    "price": {
+      "amount": 4669,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "9e8fc965-0a2c-427e-9832-685694340a03",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-11T08:50:00Z",
+    "arriveAt": "2027-01-11T10:32:00Z",
+    "price": {
+      "amount": 6919,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "8ece1128-56ce-4b42-bc9e-1dcbcb7e6268",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T14:45:00Z",
+    "arriveAt": "2027-01-13T16:27:00Z",
+    "price": {
+      "amount": 5039,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "e39836bb-e23d-4faa-afad-49e9c41c147e",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-12T14:15:00Z",
+    "arriveAt": "2027-01-12T15:02:00Z",
+    "price": {
+      "amount": 1539,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ab1021ce-aa14-4cd8-aff3-cde46aa42c9f",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-13T13:55:00Z",
+    "arriveAt": "2027-01-13T15:30:00Z",
+    "price": {
+      "amount": 7409,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "39820cff-4f77-4665-ac3c-56403c20592f",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-11T15:40:00Z",
+    "arriveAt": "2027-01-11T18:29:00Z",
+    "price": {
+      "amount": 5309,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "57021049-6a39-4aa6-9aba-c50dca3dd859",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T10:30:00Z",
+    "arriveAt": "2027-01-13T12:44:00Z",
+    "price": {
+      "amount": 11069,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "df7d0dd7-236e-4608-9acb-394acd1f5318",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-13T20:35:00Z",
+    "arriveAt": "2027-01-13T22:45:00Z",
+    "price": {
+      "amount": 9699,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "030f9be9-1f17-4f93-a3c9-7a1ecb371d97",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-11T18:35:00Z",
+    "arriveAt": "2027-01-11T20:02:00Z",
+    "price": {
+      "amount": 2469,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "02b34254-1b1f-4eb1-ae32-55a8cbd5cc86",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-12T07:45:00Z",
+    "arriveAt": "2027-01-12T09:42:00Z",
+    "price": {
+      "amount": 2499,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "14f573d0-c991-4032-9f85-c77798874bfe",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T17:30:00Z",
+    "arriveAt": "2027-01-12T18:51:00Z",
+    "price": {
+      "amount": 2559,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "434308bc-89fa-4a68-8fb5-d27bbeb79919",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T16:15:00Z",
+    "arriveAt": "2027-01-12T18:56:00Z",
+    "price": {
+      "amount": 6229,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b41c504f-e346-4415-a526-7a2bec50ace4",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T13:00:00Z",
+    "arriveAt": "2027-01-11T14:23:00Z",
+    "price": {
+      "amount": 1359,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "bdab07e7-9d9d-428e-9bf6-45f623245211",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-11T14:55:00Z",
+    "arriveAt": "2027-01-11T15:53:00Z",
+    "price": {
+      "amount": 2909,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "9aec56a8-5731-4609-9375-ee90d6b361e4",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-11T18:55:00Z",
+    "arriveAt": "2027-01-11T21:31:00Z",
+    "price": {
+      "amount": 3399,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "97fa7f04-8363-4007-9cae-9610c72c1fe3",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-13T14:00:00Z",
+    "arriveAt": "2027-01-13T18:23:00Z",
+    "price": {
+      "amount": 14659,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6e0d2648-35ce-4841-8973-2d6c4dcabfb7",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-11T18:50:00Z",
+    "arriveAt": "2027-01-11T21:24:00Z",
+    "price": {
+      "amount": 8009,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "390239d9-fa8d-4e42-ba54-e9202099d180",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-12T10:50:00Z",
+    "arriveAt": "2027-01-12T11:28:00Z",
+    "price": {
+      "amount": 1749,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "f29a6339-577b-455a-b6d5-5494f37fd50d",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-11T08:50:00Z",
+    "arriveAt": "2027-01-11T11:02:00Z",
+    "price": {
+      "amount": 3529,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c012a0ff-f0ed-4303-aa53-c19cdfa4bb9f",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T17:10:00Z",
+    "arriveAt": "2027-01-12T21:40:00Z",
+    "price": {
+      "amount": 13789,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "9ea9f508-3122-4592-bdb0-2235261e2555",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-12T06:40:00Z",
+    "arriveAt": "2027-01-12T09:33:00Z",
+    "price": {
+      "amount": 3709,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": true,
+    "disruptionMessage": "Trespass on the railway"
+  },
+  {
+    "id": "24108e9a-3f77-4cae-b318-b96d44790612",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T17:30:00Z",
+    "arriveAt": "2027-01-12T18:58:00Z",
+    "price": {
+      "amount": 2829,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "dd3f7d7e-a508-4c95-93a4-a492497de16d",
+    "originId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T17:40:00Z",
+    "arriveAt": "2027-01-12T18:39:00Z",
+    "price": {
+      "amount": 1409,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b69f68c3-e60f-4420-ac33-350c73b911d8",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-11T15:55:00Z",
+    "arriveAt": "2027-01-11T18:46:00Z",
+    "price": {
+      "amount": 4619,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "82a7f586-e61d-4cde-9747-f3877d23d479",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T11:25:00Z",
+    "arriveAt": "2027-01-13T12:42:00Z",
+    "price": {
+      "amount": 2399,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": true,
+    "disruptionMessage": "Severe weather"
+  },
+  {
+    "id": "999a1d86-99db-4302-8dab-66d33f87dfc2",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-11T18:25:00Z",
+    "arriveAt": "2027-01-11T19:49:00Z",
+    "price": {
+      "amount": 1129,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "746cdb77-1fa3-42e8-895c-cd9943b38eb4",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T10:15:00Z",
+    "arriveAt": "2027-01-12T12:38:00Z",
+    "price": {
+      "amount": 4509,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a383889a-db2c-4ac8-9c67-83932ced3c0d",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-13T14:55:00Z",
+    "arriveAt": "2027-01-13T15:54:00Z",
+    "price": {
+      "amount": 2179,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "0b9bd934-23c8-4d30-9dde-7969688613db",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T16:45:00Z",
+    "arriveAt": "2027-01-13T18:49:00Z",
+    "price": {
+      "amount": 10529,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a484e035-330f-4aa3-ab52-f93c2321e64e",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-13T15:35:00Z",
+    "arriveAt": "2027-01-13T17:10:00Z",
+    "price": {
+      "amount": 2329,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "1b4da0fe-7bb3-4605-9a74-3152627b41a1",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T15:50:00Z",
+    "arriveAt": "2027-01-11T18:30:00Z",
+    "price": {
+      "amount": 10059,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "edcd465e-3638-4821-b6e0-7cc06c52c49f",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T10:50:00Z",
+    "arriveAt": "2027-01-11T13:00:00Z",
+    "price": {
+      "amount": 7369,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a5f60735-757b-4b29-bb2a-a1462999394c",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-13T21:10:00Z",
+    "arriveAt": "2027-01-13T22:32:00Z",
+    "price": {
+      "amount": 1429,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "aaf91531-0200-41f0-8768-a84fa76afde6",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-13T15:10:00Z",
+    "arriveAt": "2027-01-13T16:36:00Z",
+    "price": {
+      "amount": 5369,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "79e13cea-b0cb-461f-bd85-de89c2171429",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T06:40:00Z",
+    "arriveAt": "2027-01-11T11:36:00Z",
+    "price": {
+      "amount": 16329,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "7d1b695e-71a0-449d-9703-262fb5cbe3f5",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-13T06:35:00Z",
+    "arriveAt": "2027-01-13T07:35:00Z",
+    "price": {
+      "amount": 1569,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "3fa7f104-1bf9-4e27-9c96-925eccf3a171",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T07:50:00Z",
+    "arriveAt": "2027-01-13T10:28:00Z",
+    "price": {
+      "amount": 5459,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "0758e201-561e-46d1-a105-716bab0e664e",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-13T13:05:00Z",
+    "arriveAt": "2027-01-13T17:37:00Z",
+    "price": {
+      "amount": 16729,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a48b3dbe-157d-44a1-86f0-28ffa9ba5a27",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T11:35:00Z",
+    "arriveAt": "2027-01-12T14:43:00Z",
+    "price": {
+      "amount": 12319,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "1ee34dc4-3b04-4a8b-805b-fdc94e7ed827",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T17:30:00Z",
+    "arriveAt": "2027-01-12T22:59:00Z",
+    "price": {
+      "amount": 11489,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "efc89849-b3aa-4efe-8458-a885ab9099a4",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T09:30:00Z",
+    "arriveAt": "2027-01-11T11:46:00Z",
+    "price": {
+      "amount": 6419,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "040a3aae-52e2-4fd9-96bf-10ab3ce915e7",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-12T11:05:00Z",
+    "arriveAt": "2027-01-12T15:39:00Z",
+    "price": {
+      "amount": 6219,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "1e1242e3-f272-42b6-b621-72ed1d0bc9bd",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T15:40:00Z",
+    "arriveAt": "2027-01-12T17:52:00Z",
+    "price": {
+      "amount": 5969,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "330f8be1-a689-4424-ba3a-10e179c773a0",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-12T10:00:00Z",
+    "arriveAt": "2027-01-12T11:33:00Z",
+    "price": {
+      "amount": 2349,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "f5e4a471-3fe6-4c9c-8758-367ba6499cdc",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-13T17:25:00Z",
+    "arriveAt": "2027-01-13T19:24:00Z",
+    "price": {
+      "amount": 7519,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "582b91ee-f8e8-435b-8c00-988a7ee1011a",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-11T14:00:00Z",
+    "arriveAt": "2027-01-11T14:25:00Z",
+    "price": {
+      "amount": 1329,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "98543881-118a-4d29-af92-3996d9f195d0",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-11T21:40:00Z",
+    "arriveAt": "2027-01-11T23:54:00Z",
+    "price": {
+      "amount": 2739,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "7466ef02-5e7b-42c8-a097-dedbefb3b939",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-11T08:50:00Z",
+    "arriveAt": "2027-01-11T09:59:00Z",
+    "price": {
+      "amount": 1639,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "15b52908-a8aa-4158-ab70-e525bc67f831",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-11T16:35:00Z",
+    "arriveAt": "2027-01-11T19:00:00Z",
+    "price": {
+      "amount": 11339,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c56bad4c-4c30-47c4-bb75-6923f910abb3",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-13T14:45:00Z",
+    "arriveAt": "2027-01-13T16:18:00Z",
+    "price": {
+      "amount": 3639,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "edef5003-1fce-41e3-842b-03ca75a72686",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-12T21:25:00Z",
+    "arriveAt": "2027-01-12T22:22:00Z",
+    "price": {
+      "amount": 979,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "d97dc9cd-033d-4bce-975a-ed2ca5c5650c",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-12T09:45:00Z",
+    "arriveAt": "2027-01-12T14:44:00Z",
+    "price": {
+      "amount": 15559,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": true,
+    "disruptionMessage": "Severe weather"
+  },
+  {
+    "id": "4c9bff5c-e188-4eaf-9e18-85c35037cd6b",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-13T10:35:00Z",
+    "arriveAt": "2027-01-13T11:22:00Z",
+    "price": {
+      "amount": 1979,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c3affcfe-734a-4ca3-8116-e3fc62e7c1a6",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T07:30:00Z",
+    "arriveAt": "2027-01-13T09:01:00Z",
+    "price": {
+      "amount": 2979,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "288b78b5-b5b4-43ca-bd42-993ccc9fd334",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T15:35:00Z",
+    "arriveAt": "2027-01-12T18:13:00Z",
+    "price": {
+      "amount": 4409,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "89456f27-d7fa-4d8d-bb2c-a025adf4e62d",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T12:30:00Z",
+    "arriveAt": "2027-01-12T13:55:00Z",
+    "price": {
+      "amount": 4129,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "3eebc04a-9df2-472e-9e82-5aae9d3616a1",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-13T17:15:00Z",
+    "arriveAt": "2027-01-13T19:19:00Z",
+    "price": {
+      "amount": 3869,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "5e9953d2-3e89-4c64-a117-dac3119c4ea3",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-13T09:05:00Z",
+    "arriveAt": "2027-01-13T10:30:00Z",
+    "price": {
+      "amount": 3099,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "9a4a99b2-e806-433c-b6e3-9356a8149562",
+    "originId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T16:05:00Z",
+    "arriveAt": "2027-01-13T17:02:00Z",
+    "price": {
+      "amount": 2039,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "bdd151b0-f64a-46ec-b0a5-648eefe9b3d0",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-13T12:35:00Z",
+    "arriveAt": "2027-01-13T13:04:00Z",
+    "price": {
+      "amount": 1709,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": true,
+    "disruptionMessage": "Signalling problem near the station"
+  },
+  {
+    "id": "5c72aebd-13b1-4e59-885c-d7147bf69552",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-13T15:20:00Z",
+    "arriveAt": "2027-01-13T17:50:00Z",
+    "price": {
+      "amount": 5639,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "9d8776a0-72d7-4bdd-b817-99ffb49e04cc",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-11T16:10:00Z",
+    "arriveAt": "2027-01-11T18:00:00Z",
+    "price": {
+      "amount": 7939,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "87ad8b26-8eaa-4841-aaa0-426df7c0d5f7",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-11T13:20:00Z",
+    "arriveAt": "2027-01-11T14:08:00Z",
+    "price": {
+      "amount": 1659,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "737d1fb6-d113-46e0-b8d7-7b9ae916da57",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-13T11:20:00Z",
+    "arriveAt": "2027-01-13T12:59:00Z",
+    "price": {
+      "amount": 8819,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": true,
+    "disruptionMessage": "Fault with this train"
+  },
+  {
+    "id": "2edc017e-1df0-4d18-8e2d-62553d131a3d",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-12T20:45:00Z",
+    "arriveAt": "2027-01-12T21:32:00Z",
+    "price": {
+      "amount": 2009,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b8db0672-f42d-47cc-80d4-af5974273ca3",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T09:50:00Z",
+    "arriveAt": "2027-01-13T12:23:00Z",
+    "price": {
+      "amount": 5939,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b576255e-9854-4f22-a102-f9c964575bc4",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-11T08:45:00Z",
+    "arriveAt": "2027-01-11T10:50:00Z",
+    "price": {
+      "amount": 9709,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "34323ec6-b0c4-401c-a9b7-c0fa26c432f6",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-12T13:00:00Z",
+    "arriveAt": "2027-01-12T14:31:00Z",
+    "price": {
+      "amount": 1819,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "9b689c88-3ae9-49fe-8c82-18dac696f5e6",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T14:00:00Z",
+    "arriveAt": "2027-01-11T16:05:00Z",
+    "price": {
+      "amount": 9969,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ff4625af-bd20-463b-b275-b5f3d436a7a8",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-11T08:20:00Z",
+    "arriveAt": "2027-01-11T10:05:00Z",
+    "price": {
+      "amount": 8699,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "84d67c4f-f0df-4684-b28e-41225894f7f1",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-13T09:40:00Z",
+    "arriveAt": "2027-01-13T11:40:00Z",
+    "price": {
+      "amount": 6039,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b25f13df-b8d4-4848-b02b-a49f18fdd2b9",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-11T10:25:00Z",
+    "arriveAt": "2027-01-11T11:16:00Z",
+    "price": {
+      "amount": 1759,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ef0a573d-53d2-456d-9040-158728e213bc",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T09:00:00Z",
+    "arriveAt": "2027-01-12T10:38:00Z",
+    "price": {
+      "amount": 2589,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6cd66193-c746-4f59-9b49-4e15e2add909",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-12T18:35:00Z",
+    "arriveAt": "2027-01-12T20:45:00Z",
+    "price": {
+      "amount": 12199,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "8f5486b7-c7b5-42bc-9a8a-aeca1a50aec3",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T10:00:00Z",
+    "arriveAt": "2027-01-11T11:28:00Z",
+    "price": {
+      "amount": 3469,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "47a2a10b-b62e-4b49-a472-96a4ff38b918",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-11T09:15:00Z",
+    "arriveAt": "2027-01-11T10:48:00Z",
+    "price": {
+      "amount": 4049,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": true,
+    "disruptionMessage": "Signalling problem near the station"
+  },
+  {
+    "id": "64988bde-cd02-44db-ad11-15d750a46c85",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-12T08:45:00Z",
+    "arriveAt": "2027-01-12T10:09:00Z",
+    "price": {
+      "amount": 3029,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "8da5d39b-42c2-4797-8426-fcc9255b30e2",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-13T16:15:00Z",
+    "arriveAt": "2027-01-13T16:36:00Z",
+    "price": {
+      "amount": 1249,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "f63fce41-3a9a-4a5e-9761-32ed069f14f1",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-13T21:35:00Z",
+    "arriveAt": "2027-01-13T23:58:00Z",
+    "price": {
+      "amount": 10039,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "cf8a368e-35ba-4357-bca8-7f31cfd7f3b9",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-12T07:35:00Z",
+    "arriveAt": "2027-01-12T08:34:00Z",
+    "price": {
+      "amount": 2189,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "3db0174e-7938-478a-89b5-aab0c12169db",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-11T18:40:00Z",
+    "arriveAt": "2027-01-11T19:13:00Z",
+    "price": {
+      "amount": 779,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "8b15bd94-a42d-4cd7-bd35-9f6a74503887",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-13T07:00:00Z",
+    "arriveAt": "2027-01-13T07:53:00Z",
+    "price": {
+      "amount": 2899,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "39d1c7ff-b27e-4442-bd7f-e9733e42df5b",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-13T17:20:00Z",
+    "arriveAt": "2027-01-13T20:08:00Z",
+    "price": {
+      "amount": 8719,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "732e2016-add7-42c9-a747-b93c9ae77eab",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-13T08:15:00Z",
+    "arriveAt": "2027-01-13T10:42:00Z",
+    "price": {
+      "amount": 6469,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "d1bdb8c0-c71d-4e60-9d52-06abb7e6427c",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-11T20:55:00Z",
+    "arriveAt": "2027-01-12T01:25:00Z",
+    "price": {
+      "amount": 14829,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "1327f1bc-2784-478f-b84f-16b3a79fbfaf",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-11T20:05:00Z",
+    "arriveAt": "2027-01-11T21:55:00Z",
+    "price": {
+      "amount": 9159,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "46015028-b8be-4f3d-8b9f-af6def3a6f27",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-13T15:55:00Z",
+    "arriveAt": "2027-01-13T17:30:00Z",
+    "price": {
+      "amount": 3369,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "3d0a5f0c-0c39-4ec7-9f31-74054d183eba",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-12T08:00:00Z",
+    "arriveAt": "2027-01-12T09:48:00Z",
+    "price": {
+      "amount": 4129,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "8471b4b0-ae1b-4f69-b740-d83173318749",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-13T19:30:00Z",
+    "arriveAt": "2027-01-13T21:41:00Z",
+    "price": {
+      "amount": 10679,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b88416d2-d28f-4f68-8871-d7b38468b74d",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T06:55:00Z",
+    "arriveAt": "2027-01-11T07:40:00Z",
+    "price": {
+      "amount": 1499,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "28b2bf21-4d47-4ed6-a666-3769e1d46f82",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-12T11:35:00Z",
+    "arriveAt": "2027-01-12T12:26:00Z",
+    "price": {
+      "amount": 2389,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b24445a7-b7e5-4481-b1c6-81ec935f2b0a",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-12T10:00:00Z",
+    "arriveAt": "2027-01-12T12:12:00Z",
+    "price": {
+      "amount": 8429,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "0316d2d6-fa4a-48ef-a383-7348873dc8bd",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-12T07:15:00Z",
+    "arriveAt": "2027-01-12T08:02:00Z",
+    "price": {
+      "amount": 1499,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "febec0db-9a3a-4103-ae3c-453214348f62",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-11T21:55:00Z",
+    "arriveAt": "2027-01-11T23:58:00Z",
+    "price": {
+      "amount": 9459,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "8f9b72ae-d85c-46bd-adda-4f8dcea60f4c",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T09:25:00Z",
+    "arriveAt": "2027-01-13T14:09:00Z",
+    "price": {
+      "amount": 14859,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b6ca1127-e9f8-4970-8d98-f9e28d888beb",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T21:25:00Z",
+    "arriveAt": "2027-01-12T22:10:00Z",
+    "price": {
+      "amount": 2139,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "713f8f8c-ec8b-4537-98ab-4778143b45e3",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-11T18:30:00Z",
+    "arriveAt": "2027-01-11T19:43:00Z",
+    "price": {
+      "amount": 1129,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "0cf2b69b-0577-4ea9-b899-924698de8ebb",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-11T12:05:00Z",
+    "arriveAt": "2027-01-11T17:15:00Z",
+    "price": {
+      "amount": 13699,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "64ab851b-f1fa-46e7-970d-750705eee1d4",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T16:15:00Z",
+    "arriveAt": "2027-01-12T18:19:00Z",
+    "price": {
+      "amount": 3439,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "2095eef6-8ded-49fb-8bb0-0f20b27c4026",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T09:55:00Z",
+    "arriveAt": "2027-01-13T12:13:00Z",
+    "price": {
+      "amount": 5629,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "dbccc477-09e9-4b0a-9f46-529061ee411a",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T16:30:00Z",
+    "arriveAt": "2027-01-12T18:12:00Z",
+    "price": {
+      "amount": 3229,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "8ae769ed-de8e-4e0b-a85c-6e4a004b6fab",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T08:25:00Z",
+    "arriveAt": "2027-01-11T10:47:00Z",
+    "price": {
+      "amount": 11079,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "f1533ae8-670a-4c5c-b321-bf214dd8eb85",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-12T10:05:00Z",
+    "arriveAt": "2027-01-12T12:24:00Z",
+    "price": {
+      "amount": 7679,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "8d1fb540-74ef-4545-be65-260378e3654b",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T10:35:00Z",
+    "arriveAt": "2027-01-13T13:31:00Z",
+    "price": {
+      "amount": 7499,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "9f044aed-7552-4327-8262-7f7312922f83",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-12T18:10:00Z",
+    "arriveAt": "2027-01-12T20:00:00Z",
+    "price": {
+      "amount": 3969,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c09cb506-48f1-496d-9c4f-fb4671b701aa",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-12T11:55:00Z",
+    "arriveAt": "2027-01-12T13:41:00Z",
+    "price": {
+      "amount": 7809,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "2303f6c6-d69d-42f1-ae4c-84ffa8c01f05",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T17:15:00Z",
+    "arriveAt": "2027-01-11T19:42:00Z",
+    "price": {
+      "amount": 8829,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "f0d0270f-d4d1-4d55-9db6-b84415fa9483",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-13T10:25:00Z",
+    "arriveAt": "2027-01-13T12:03:00Z",
+    "price": {
+      "amount": 1379,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "0ed2ec9d-3d17-4712-98b2-2277f413db19",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-13T10:40:00Z",
+    "arriveAt": "2027-01-13T11:22:00Z",
+    "price": {
+      "amount": 1229,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "f3d04ffb-4470-4848-929e-cc924a11be44",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-13T17:40:00Z",
+    "arriveAt": "2027-01-13T18:30:00Z",
+    "price": {
+      "amount": 1329,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "2b840c67-2e18-4554-8ae2-8e66ae8a7813",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-12T07:20:00Z",
+    "arriveAt": "2027-01-12T09:14:00Z",
+    "price": {
+      "amount": 5639,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "71710434-134c-4c92-ac5b-227cdfde4fbf",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T12:15:00Z",
+    "arriveAt": "2027-01-13T14:33:00Z",
+    "price": {
+      "amount": 6609,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "0a530df9-9a72-483c-b266-986cb46788bd",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-13T20:20:00Z",
+    "arriveAt": "2027-01-13T21:57:00Z",
+    "price": {
+      "amount": 5309,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ff574e2b-4991-4b9b-abc2-026faf34cf65",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-11T16:50:00Z",
+    "arriveAt": "2027-01-11T19:06:00Z",
+    "price": {
+      "amount": 8389,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "f6ba745b-a558-41e3-bab2-b77dfa740cc8",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-11T08:35:00Z",
+    "arriveAt": "2027-01-11T09:00:00Z",
+    "price": {
+      "amount": 1489,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "4f6e274b-deda-4027-a550-f74a1422373f",
+    "originId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T17:05:00Z",
+    "arriveAt": "2027-01-11T17:57:00Z",
+    "price": {
+      "amount": 2419,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "89628f6e-929c-43b3-b3c0-8bf18167999f",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T20:40:00Z",
+    "arriveAt": "2027-01-12T21:45:00Z",
+    "price": {
+      "amount": 1169,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "793b4c32-2050-4494-bd11-48022702878b",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T08:50:00Z",
+    "arriveAt": "2027-01-13T11:07:00Z",
+    "price": {
+      "amount": 6229,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": true,
+    "disruptionMessage": "Signalling problem near the station"
+  },
+  {
+    "id": "0f321333-ce31-4937-b4fa-32b6d0437e4c",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-13T17:55:00Z",
+    "arriveAt": "2027-01-13T19:08:00Z",
+    "price": {
+      "amount": 1799,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "1238d630-743b-45a2-9c0f-2fcfb3f6fe0d",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-12T20:55:00Z",
+    "arriveAt": "2027-01-12T23:06:00Z",
+    "price": {
+      "amount": 6029,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "885f6e66-c2b6-42c5-ba5d-310011b7e948",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T15:15:00Z",
+    "arriveAt": "2027-01-13T17:22:00Z",
+    "price": {
+      "amount": 5699,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b4a69f3c-8d3a-4d99-b11c-21c9bdc14f1f",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T19:20:00Z",
+    "arriveAt": "2027-01-11T20:41:00Z",
+    "price": {
+      "amount": 5489,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "2fd340c0-f945-42fd-96cb-1ab062fb26d7",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-11T14:05:00Z",
+    "arriveAt": "2027-01-11T16:35:00Z",
+    "price": {
+      "amount": 9049,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "216e9fe5-93f3-4596-8c1c-8b0556771f36",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-11T18:15:00Z",
+    "arriveAt": "2027-01-11T19:47:00Z",
+    "price": {
+      "amount": 1249,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "d9f2dd0d-4cc9-45f2-a42e-50374a552ea0",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-11T20:05:00Z",
+    "arriveAt": "2027-01-11T22:31:00Z",
+    "price": {
+      "amount": 8809,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "5e781fd7-94e0-43ba-a9f9-48b24e6384bb",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T21:35:00Z",
+    "arriveAt": "2027-01-12T02:21:00Z",
+    "price": {
+      "amount": 9779,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "e9da484a-8075-4f1f-87e5-f0fe5da8d6d2",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T16:55:00Z",
+    "arriveAt": "2027-01-12T18:49:00Z",
+    "price": {
+      "amount": 9629,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "20509c62-08e8-45d7-b02c-1821c8040fb7",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-13T18:25:00Z",
+    "arriveAt": "2027-01-13T20:20:00Z",
+    "price": {
+      "amount": 4759,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a0ee89ae-d453-4d32-8b0d-bb418d5288f1",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T14:00:00Z",
+    "arriveAt": "2027-01-11T16:35:00Z",
+    "price": {
+      "amount": 13989,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a301ec03-0e5d-4c6a-b9db-78628d7dd772",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-13T15:50:00Z",
+    "arriveAt": "2027-01-13T18:28:00Z",
+    "price": {
+      "amount": 3629,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "e0f3eab0-5cec-4eb5-add9-68311ca35cfb",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T10:25:00Z",
+    "arriveAt": "2027-01-13T12:57:00Z",
+    "price": {
+      "amount": 10489,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "13f3cade-7a10-413f-b6a2-c52b00473139",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-12T15:55:00Z",
+    "arriveAt": "2027-01-12T17:10:00Z",
+    "price": {
+      "amount": 1859,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "fcc4091b-f457-47c6-b894-6a15c34201db",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-12T17:25:00Z",
+    "arriveAt": "2027-01-12T18:18:00Z",
+    "price": {
+      "amount": 1309,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b1ac040d-6c1c-4405-9c3f-42e0fcf7b842",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-13T13:40:00Z",
+    "arriveAt": "2027-01-13T14:35:00Z",
+    "price": {
+      "amount": 1919,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "aae65fc1-76f2-4bfe-8d29-a36f222282e1",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-13T11:55:00Z",
+    "arriveAt": "2027-01-13T14:12:00Z",
+    "price": {
+      "amount": 12409,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "680ac07a-2a93-4d62-bc83-5dc0d9441fa5",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-13T09:00:00Z",
+    "arriveAt": "2027-01-13T11:32:00Z",
+    "price": {
+      "amount": 13949,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c8ad0899-b630-494d-a147-adeb277b0667",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-12T18:05:00Z",
+    "arriveAt": "2027-01-12T20:56:00Z",
+    "price": {
+      "amount": 7269,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": true,
+    "disruptionMessage": "Shortage of train crew"
+  },
+  {
+    "id": "517400f8-0b2c-482a-a928-8e92c68a152f",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T18:35:00Z",
+    "arriveAt": "2027-01-13T21:24:00Z",
+    "price": {
+      "amount": 8739,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a1c7cc8a-0435-4b64-893a-d23298c3e3ca",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-12T19:50:00Z",
+    "arriveAt": "2027-01-12T21:51:00Z",
+    "price": {
+      "amount": 4129,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "d296a12d-8ac3-4ac4-9dea-a737fdab3441",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-11T21:40:00Z",
+    "arriveAt": "2027-01-11T22:28:00Z",
+    "price": {
+      "amount": 1249,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "21ebfaa9-1a2b-469c-850f-69eec2e79a98",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-12T18:25:00Z",
+    "arriveAt": "2027-01-12T20:50:00Z",
+    "price": {
+      "amount": 8619,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "4104a8b5-a34d-47c5-b60d-ebbb3b70b3a1",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-13T08:45:00Z",
+    "arriveAt": "2027-01-13T11:11:00Z",
+    "price": {
+      "amount": 7509,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "9e50aa42-ca6d-4da1-989b-c4da9b37a22b",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "departAt": "2027-01-11T10:45:00Z",
+    "arriveAt": "2027-01-11T13:26:00Z",
+    "price": {
+      "amount": 5129,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a417c093-80a8-423d-97ea-ec838892042f",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-13T15:05:00Z",
+    "arriveAt": "2027-01-13T17:08:00Z",
+    "price": {
+      "amount": 4629,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "e7c99b26-1141-45c6-ba9b-edd40f1259e0",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T06:45:00Z",
+    "arriveAt": "2027-01-12T08:57:00Z",
+    "price": {
+      "amount": 4959,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "81b13b80-65e1-40f5-8a0e-e8c4f2dcb12b",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "departAt": "2027-01-12T08:00:00Z",
+    "arriveAt": "2027-01-12T08:48:00Z",
+    "price": {
+      "amount": 1089,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "fb16f757-76f1-46ab-af47-5b49c775e395",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-13T16:10:00Z",
+    "arriveAt": "2027-01-13T17:55:00Z",
+    "price": {
+      "amount": 8709,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "be9d61ee-18b8-4245-ae8f-75a117dded81",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T16:50:00Z",
+    "arriveAt": "2027-01-12T21:25:00Z",
+    "price": {
+      "amount": 6829,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "54fd9ad3-9716-408e-b721-69bb80962718",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-11T18:30:00Z",
+    "arriveAt": "2027-01-11T21:24:00Z",
+    "price": {
+      "amount": 7489,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Capital Connect",
+    "isCancelled": true,
+    "disruptionMessage": "Signalling problem near the station"
+  },
+  {
+    "id": "8d4a75b8-551a-48ea-985a-0afa7bfdcc12",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T14:00:00Z",
+    "arriveAt": "2027-01-13T16:25:00Z",
+    "price": {
+      "amount": 11079,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "14cb0564-0743-4c3b-9d20-c3bfd342af08",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T10:10:00Z",
+    "arriveAt": "2027-01-11T12:14:00Z",
+    "price": {
+      "amount": 4589,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "01a1fb0f-268b-44b6-bec0-a285cbc4ec0e",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T20:25:00Z",
+    "arriveAt": "2027-01-13T21:11:00Z",
+    "price": {
+      "amount": 1849,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "3e9aec86-0325-4fbd-9ce8-e1c5dbd30aec",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T09:45:00Z",
+    "arriveAt": "2027-01-12T10:45:00Z",
+    "price": {
+      "amount": 1859,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": true,
+    "disruptionMessage": "Signalling problem near the station"
+  },
+  {
+    "id": "48212ddb-45b8-4cd9-a7cb-6f2a8da01097",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-13T15:50:00Z",
+    "arriveAt": "2027-01-13T17:15:00Z",
+    "price": {
+      "amount": 3019,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b184d1fc-8991-401a-a2b0-3c4b7c966b55",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-13T10:40:00Z",
+    "arriveAt": "2027-01-13T11:29:00Z",
+    "price": {
+      "amount": 1849,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "2722796e-9a36-41ec-ac6a-6e9a328067a1",
+    "originId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T17:25:00Z",
+    "arriveAt": "2027-01-11T18:44:00Z",
+    "price": {
+      "amount": 1919,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "7b70c3b8-a81f-4ec3-a79c-658a36760ce5",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T19:55:00Z",
+    "arriveAt": "2027-01-13T00:24:00Z",
+    "price": {
+      "amount": 10109,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "3712f2d1-87cd-46a1-bf01-2e32177d6e7e",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "departAt": "2027-01-11T10:45:00Z",
+    "arriveAt": "2027-01-11T11:46:00Z",
+    "price": {
+      "amount": 3189,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6b44fa8d-d5f2-4073-b414-02b1e4429ebb",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T06:45:00Z",
+    "arriveAt": "2027-01-12T09:06:00Z",
+    "price": {
+      "amount": 7079,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "746f7891-0964-4bbf-8cd3-21b0c2b01cfd",
+    "originId": "9a1de644-815e-46d1-bb8f-aa1837f8a88b",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T11:25:00Z",
+    "arriveAt": "2027-01-11T13:44:00Z",
+    "price": {
+      "amount": 9469,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c4dabddb-e0b1-4aba-a6a2-7967a79b44b6",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-11T15:35:00Z",
+    "arriveAt": "2027-01-11T19:58:00Z",
+    "price": {
+      "amount": 15209,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "fd9cfbb0-d1f1-4485-829a-4a7c4c80d33a",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-13T12:25:00Z",
+    "arriveAt": "2027-01-13T13:56:00Z",
+    "price": {
+      "amount": 3669,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": true,
+    "disruptionMessage": "Shortage of train crew"
+  },
+  {
+    "id": "5a1baf0e-5911-46dc-9d3e-503a9645f0e4",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-12T12:35:00Z",
+    "arriveAt": "2027-01-12T13:30:00Z",
+    "price": {
+      "amount": 1879,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "49646b96-fa3c-4628-8926-21df465568b7",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-12T21:50:00Z",
+    "arriveAt": "2027-01-13T00:28:00Z",
+    "price": {
+      "amount": 3149,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "17a0df49-0d01-480f-989a-40c0e87d1c78",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-13T12:55:00Z",
+    "arriveAt": "2027-01-13T14:20:00Z",
+    "price": {
+      "amount": 4859,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a5b5cdc2-a181-485e-8a0a-c6ac0d67d38e",
+    "originId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-13T17:25:00Z",
+    "arriveAt": "2027-01-13T19:07:00Z",
+    "price": {
+      "amount": 3269,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "e1e3db63-ef7d-4c76-b92d-a22b21df306f",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-12T07:25:00Z",
+    "arriveAt": "2027-01-12T09:38:00Z",
+    "price": {
+      "amount": 11149,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "dea45c19-d024-4d72-b748-967f961d33ba",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-12T13:10:00Z",
+    "arriveAt": "2027-01-12T17:48:00Z",
+    "price": {
+      "amount": 15629,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c5f8e2f8-414f-4994-a845-77805e20c957",
+    "originId": "371ecd7b-27cd-4130-8722-9389571aa876",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-12T08:35:00Z",
+    "arriveAt": "2027-01-12T09:16:00Z",
+    "price": {
+      "amount": 1499,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "50cae32d-0aba-490e-a2c3-28aa33107475",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-11T11:10:00Z",
+    "arriveAt": "2027-01-11T13:06:00Z",
+    "price": {
+      "amount": 5839,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": true,
+    "disruptionMessage": "Fault with this train"
+  },
+  {
+    "id": "1064005c-3985-43cf-bf76-be1d1efa2197",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "departAt": "2027-01-11T12:55:00Z",
+    "arriveAt": "2027-01-11T15:11:00Z",
+    "price": {
+      "amount": 8989,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "f4427e0b-6148-4bb3-889b-78d5dbfdd97e",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-11T21:20:00Z",
+    "arriveAt": "2027-01-11T23:12:00Z",
+    "price": {
+      "amount": 10109,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "0e614bcd-9767-4900-8651-0367cbdc4318",
+    "originId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "destinationId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "departAt": "2027-01-12T16:50:00Z",
+    "arriveAt": "2027-01-12T17:37:00Z",
+    "price": {
+      "amount": 2499,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a987b218-ff84-4aef-9336-723b8f964685",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-12T19:40:00Z",
+    "arriveAt": "2027-01-12T21:31:00Z",
+    "price": {
+      "amount": 4129,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "54f90429-a7de-42cc-9da4-f4a70c3ce284",
+    "originId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-11T18:40:00Z",
+    "arriveAt": "2027-01-11T20:41:00Z",
+    "price": {
+      "amount": 5779,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "506e50c7-7aa0-41e9-b36b-00cbb1fead13",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "departAt": "2027-01-11T16:35:00Z",
+    "arriveAt": "2027-01-11T17:24:00Z",
+    "price": {
+      "amount": 1379,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "a0279a18-6576-4410-8d41-ee472a5fda18",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "departAt": "2027-01-12T14:05:00Z",
+    "arriveAt": "2027-01-12T15:10:00Z",
+    "price": {
+      "amount": 1409,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b788f5d1-ffe5-45f6-a5ed-cfe34f2dad3f",
+    "originId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "destinationId": "bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9",
+    "departAt": "2027-01-12T17:35:00Z",
+    "arriveAt": "2027-01-12T20:01:00Z",
+    "price": {
+      "amount": 8109,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Capital Connect",
+    "isCancelled": true,
+    "disruptionMessage": "Severe weather"
+  },
+  {
+    "id": "54ec3f33-8a62-4cbd-a582-b678ad5229dd",
+    "originId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "destinationId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "departAt": "2027-01-11T18:05:00Z",
+    "arriveAt": "2027-01-11T20:37:00Z",
+    "price": {
+      "amount": 6409,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6d39da75-aee7-4ab2-a1fa-8e7a078c26ce",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-12T07:35:00Z",
+    "arriveAt": "2027-01-12T09:08:00Z",
+    "price": {
+      "amount": 5369,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "1869a217-f94d-4fcb-9ba3-496ffa323f69",
+    "originId": "b74d0fb1-32e7-4629-8fad-c1a606cb0fb3",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-13T06:55:00Z",
+    "arriveAt": "2027-01-13T09:33:00Z",
+    "price": {
+      "amount": 6869,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "b048faa1-12ae-4c22-b41b-77f54c24a053",
+    "originId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-11T15:50:00Z",
+    "arriveAt": "2027-01-11T18:12:00Z",
+    "price": {
+      "amount": 4459,
+      "currency": "GBP"
+    },
+    "changes": 2,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "c6b28def-f8d8-47f1-886c-6544a7d4cf50",
+    "originId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-12T09:30:00Z",
+    "arriveAt": "2027-01-12T10:55:00Z",
+    "price": {
+      "amount": 3769,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "32ebd689-9be5-48c7-81f6-31d4a39231a7",
+    "originId": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "destinationId": "17fc695a-07a0-4a6e-8822-e8f36c031199",
+    "departAt": "2027-01-13T14:40:00Z",
+    "arriveAt": "2027-01-13T17:14:00Z",
+    "price": {
+      "amount": 13029,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Midlands Express",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "ffd2f491-dff3-49aa-8c36-a70c3f5e3b8c",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "6c307511-b2b9-437a-a8df-6ec4ce4a2bbd",
+    "departAt": "2027-01-12T20:40:00Z",
+    "arriveAt": "2027-01-12T21:28:00Z",
+    "price": {
+      "amount": 1979,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Coastline Trains",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "54e07431-cf13-4b65-9450-afa2d8e70aeb",
+    "originId": "c241330b-01a9-471f-9e8a-774bcf36d58b",
+    "destinationId": "972a8469-1641-4f82-8b9d-2434e465e150",
+    "departAt": "2027-01-12T06:05:00Z",
+    "arriveAt": "2027-01-12T07:39:00Z",
+    "price": {
+      "amount": 5319,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Capital Connect",
+    "isCancelled": true,
+    "disruptionMessage": "Signalling problem near the station"
+  },
+  {
+    "id": "15bfbe97-98a2-4f1c-914d-cfaef10013a7",
+    "originId": "23b8c1e9-3924-46de-beb1-3b9046685257",
+    "destinationId": "5be6128e-18c2-4797-a142-ea7d17be3111",
+    "departAt": "2027-01-11T18:30:00Z",
+    "arriveAt": "2027-01-11T19:26:00Z",
+    "price": {
+      "amount": 2109,
+      "currency": "GBP"
+    },
+    "changes": 0,
+    "carrier": "Northbound Rail",
+    "isCancelled": false,
+    "disruptionMessage": null
+  },
+  {
+    "id": "6df72cd3-979a-4051-b317-591a3283daa4",
+    "originId": "47378190-96da-4dac-b2ff-5d2a386ecbe0",
+    "destinationId": "6b65a6a4-8b81-48f6-b38a-088ca65ed389",
+    "departAt": "2027-01-11T11:10:00Z",
+    "arriveAt": "2027-01-11T12:30:00Z",
+    "price": {
+      "amount": 929,
+      "currency": "GBP"
+    },
+    "changes": 1,
+    "carrier": "Highland Line",
+    "isCancelled": false,
+    "disruptionMessage": null
+  }
+]
